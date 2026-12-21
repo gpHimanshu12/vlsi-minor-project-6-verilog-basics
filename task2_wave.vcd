@@ -1,0 +1,29 @@
+$date
+	Wed Dec 16 12:40:03 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_task2 $end
+$var wire 32 ! sum [31:0] $end
+$scope module uut $end
+$var integer 32 " num1 [31:0] $end
+$var integer 32 # num2 [31:0] $end
+$var integer 32 $ sum [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1100100 $
+b111010 #
+b101010 "
+b1100100 !
+$end
+#10000

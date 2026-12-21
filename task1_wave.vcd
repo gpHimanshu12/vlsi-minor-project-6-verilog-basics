@@ -1,0 +1,29 @@
+$date
+	Wed Dec 16 12:39:03 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_task1 $end
+$var wire 8 ! b [7:0] $end
+$var wire 8 " a [7:0] $end
+$scope module uut $end
+$var reg 8 # a [7:0] $end
+$var reg 8 $ b [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111111 $
+b11001 #
+b11001 "
+b111111 !
+$end
+#10000
