@@ -1,0 +1,1 @@
+# vlsi-minor-project-6-verilog-basics
